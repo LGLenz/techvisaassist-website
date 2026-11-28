@@ -50,7 +50,7 @@ const TRANSLATIONS = {
 
     "advisor.eyebrow": "Your advisor",
     "advisor.title": "Meet Elias Lenz",
-    "advisor.role": "IT consultant and TechVisaAssist advisor · Kestura UG (haftungsbeschränkt)",
+    "advisor.role": "Freelance IT consultant · TechVisaAssist",
     "advisor.body": "I have years of hands-on experience with German digital public services and online portals. In our sessions I stay with you on screen, step by step, explaining each question in plain language until your form is ready to submit.",
     "advisor.image_alt": "Portrait of Elias Lenz, TechVisaAssist advisor",
     "advisor.lang_title": "Languages",
@@ -166,7 +166,7 @@ const TRANSLATIONS = {
 
     "advisor.eyebrow": "Ihr Berater",
     "advisor.title": "Elias Lenz stellt sich vor",
-    "advisor.role": "IT-Berater und Ansprechpartner bei TechVisaAssist · Kestura UG (haftungsbeschränkt)",
+    "advisor.role": "Freiberuflicher IT-Berater · TechVisaAssist",
     "advisor.body": "Ich habe langjährige praktische Erfahrung mit digitalen Verwaltungsdiensten und Online-Portalen in Deutschland. In unseren Sitzungen begleite ich Sie Schritt für Schritt am Bildschirm und erkläre jede Frage verständlich, bis Ihr Formular bereit zum Absenden ist.",
     "advisor.image_alt": "Porträt von Elias Lenz, Berater bei TechVisaAssist",
     "advisor.lang_title": "Sprachen",
