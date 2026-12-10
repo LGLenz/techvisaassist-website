@@ -417,7 +417,8 @@ section { padding-block: clamp(var(--space-16), 8vw, var(--space-32)); }
 
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; }
-  .hero-media { order: -1; }
+  /* Headline and booking button come first on mobile; the photo follows and is shorter. */
+  .hero-media img { aspect-ratio: 16 / 9; }
   .hero-copy, .hero .lead { max-width: 100%; }
 
   .about-grid { grid-template-columns: 1fr; }
