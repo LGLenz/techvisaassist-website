@@ -107,7 +107,7 @@ const TRANSLATIONS = {
     "contact.phone_advisory": "(Elias Lenz)",
     "contact.note": "Please don't send sensitive personal documents by email — we'll share a secure upload link once your session is booked.",
 
-    "footer.operated": "Run by Elias Lenz",
+    "footer.operated": "Run by Elias Lenz · Partner of Kestura UG (haftungsbeschränkt)",
     "footer.impressum": "Impressum",
     "footer.datenschutz": "Datenschutz",
     "footer.rights": "All rights reserved.",
@@ -211,7 +211,7 @@ const TRANSLATIONS = {
     "contact.phone_advisory": "(Elias Lenz)",
     "contact.note": "Bitte senden Sie keine sensiblen persönlichen Dokumente per E-Mail — wir teilen einen sicheren Upload-Link, sobald Ihre Sitzung gebucht ist.",
 
-    "footer.operated": "Ein Angebot von Elias Lenz",
+    "footer.operated": "Ein Angebot von Elias Lenz · Partner der Kestura UG (haftungsbeschränkt)",
     "footer.impressum": "Impressum",
     "footer.datenschutz": "Datenschutz",
     "footer.rights": "Alle Rechte vorbehalten.",
@@ -271,7 +271,7 @@ const TRANSLATIONS = {
     "contact.title": "Maswali? Tunafurahi kusaidia.",
     "contact.phone_advisory": "(Elias Lenz)",
 
-    "footer.operated": "Inaendeshwa na Elias Lenz"
+    "footer.operated": "Inaendeshwa na Elias Lenz · Mshirika wa Kestura UG (haftungsbeschränkt)"
   }
 };
 
